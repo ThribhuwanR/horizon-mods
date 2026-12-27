@@ -15,6 +15,8 @@ Explore, and the mod works out the world's seed from the structures and dungeons
 
 In the game it found the right seed in four 26.4.1 worlds.
 
+**Something wrong?** No seed, a wrong one, or a structure that is not detected: [report it here](https://github.com/ThribhuwanR/seedcrackerx-horizon/issues/new/choose).
+
 **Credits.** A port of [SeedCrackerX](https://github.com/19MisterX98/SeedcrackerX) by 19MisterX98 and its contributors, with the SeedFinding libraries by KaptainWutax, Neil and Matthew Bolan. It started from [horizon-seedcrackerx](https://github.com/luhnox/horizon-seedcrackerx) 0.2.3 by luhnox. All are MIT, and so is this mod; `NOTICE.md` has their copyright notices and `CREDITS.md` says who made what. It is not an official SeedCrackerX release. Written with help from Claude, Anthropic's AI.
 
 **For reviewers**
