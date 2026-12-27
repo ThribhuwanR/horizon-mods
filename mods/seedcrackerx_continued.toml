@@ -15,7 +15,7 @@ Explore, and the mod works out the world's seed from the structures and dungeons
 
 In the game it found the right seed in four 26.4.1 worlds.
 
-**Credits.** A port of [SeedCrackerX](https://github.com/19MisterX98/SeedcrackerX) by 19MisterX98 and its contributors, with the SeedFinding libraries by KaptainWutax, Neil and Matthew Bolan. It started from [horizon-seedcrackerx](https://github.com/luhnox/horizon-seedcrackerx) 0.2.3 by luhnox. Those are MIT; `NOTICE.md` has their copyright notices and licence. This mod as a whole is under the GNU GPL, version 3 or later, and `CREDITS.md` says who made what. It is not an official SeedCrackerX release. Written with help from Claude, Anthropic's AI.
+**Credits.** A port of [SeedCrackerX](https://github.com/19MisterX98/SeedcrackerX) by 19MisterX98 and its contributors, with the SeedFinding libraries by KaptainWutax, Neil and Matthew Bolan. It started from [horizon-seedcrackerx](https://github.com/luhnox/horizon-seedcrackerx) 0.2.3 by luhnox. All are MIT, and so is this mod; `NOTICE.md` has their copyright notices and `CREDITS.md` says who made what. It is not an official SeedCrackerX release. Written with help from Claude, Anthropic's AI.
 
 **For reviewers**
 - Network: none. The online seed database of the original is not in this version.
@@ -28,7 +28,7 @@ In the game it found the right seed in four 26.4.1 worlds.
 authors = ["ThribhuwanR", "luhnox (first Horizon port)", "19MisterX98 and the SeedCrackerX contributors", "KaptainWutax, Neil and Matthew Bolan (SeedFinding)"]
 owners = ["ThribhuwanR"]
 owner_ids = [242196038]
-license = "GPL-3.0-or-later"
+license = "MIT"
 source = "https://github.com/ThribhuwanR/seedcrackerx-horizon"
 icon = "icons/seedcrackerx_continued.png"
 screenshots = ["screenshots/seedcrackerx_continued/1.jpg", "screenshots/seedcrackerx_continued/2.jpg", "screenshots/seedcrackerx_continued/3.jpg", "screenshots/seedcrackerx_continued/4.jpg"]
@@ -40,5 +40,5 @@ version = "0.5.1"
 published = "2026-12-27"
 game = "26.4.1"
 file = "seedcrackerx_continued-0.5.1.hmod"
-sha256 = "1c424bc4b2bf6236323cb8972c46c700439e16503d4d6797cff43869dc74014f"
+sha256 = "5aef50219ec98c5e232eb3d69ba2beb415e1b6a572236930b81ff795d0f7f48c"
 changelog = "First listing."
