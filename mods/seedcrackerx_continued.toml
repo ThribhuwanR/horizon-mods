@@ -36,9 +36,9 @@ categories = ["utility"]
 tags = ["seed", "structures", "exploration", "dungeons"]
 
 [[versions]]
-version = "0.5.0"
+version = "0.5.1"
 published = "2026-12-27"
 game = "26.4.1"
-file = "seedcrackerx_continued-0.5.0.hmod"
-sha256 = "a0772b99e97af1c60e589397f2a31c9c0539f21c98779886273b695d79c3d3b7"
+file = "seedcrackerx_continued-0.5.1.hmod"
+sha256 = "1377a49d712b33e743bc80fee454780e547bb53d31276949c4552a53d016ebd1"
 changelog = "First listing."
